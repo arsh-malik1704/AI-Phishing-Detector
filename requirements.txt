@@ -1,0 +1,6 @@
+streamlit
+requests
+dnspython
+validators
+python-whois
+beautifulsoup4

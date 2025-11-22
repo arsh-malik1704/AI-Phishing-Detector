@@ -1,0 +1,13 @@
+# Python environment files
+__pycache__/
+*.pyc
+
+# Streamlit/App-specific files
+.streamlit/secrets.toml
+.streamlit/
+/venv/
+/env/
+
+# General Logs/Data
+*.log
+*.sqlite
